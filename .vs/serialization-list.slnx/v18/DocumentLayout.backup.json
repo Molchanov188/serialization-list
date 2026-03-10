@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Prog\\cpp\\serialization-list\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5585E84-04BC-415A-807D-E5089A43B721}|serialization-list\\serialization-list.vcxproj|D:\\Prog\\cpp\\serialization-list\\serialization-list\\serialization-list.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D5585E84-04BC-415A-807D-E5089A43B721}|serialization-list\\serialization-list.vcxproj|solutionrelative:serialization-list\\serialization-list.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "serialization-list.cpp",
+              "DocumentMoniker": "D:\\Prog\\cpp\\serialization-list\\serialization-list\\serialization-list.cpp",
+              "RelativeDocumentMoniker": "serialization-list\\serialization-list.cpp",
+              "ToolTip": "D:\\Prog\\cpp\\serialization-list\\serialization-list\\serialization-list.cpp",
+              "RelativeToolTip": "serialization-list\\serialization-list.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-10T08:41:52.157Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
